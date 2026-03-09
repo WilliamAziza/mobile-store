@@ -112,7 +112,9 @@ export default function Cart() {
               <CartIcon className="w-16 h-16 mx-auto mb-4 text-foreground/30" />
               <p className="text-lg text-foreground/70 mb-6">Your cart is empty</p>
               <Link href="/products">
-                <Button>Continue Shopping</Button>
+                <a>
+                  <Button className="w-full">Continue Shopping</Button>
+                </a>
               </Link>
             </CardContent>
           </Card>
@@ -194,15 +196,19 @@ export default function Cart() {
                   </div>
 
                   <Link href="/checkout">
-                    <Button className="w-full" size="lg">
-                      Proceed to Checkout
-                    </Button>
+                    <a>
+                      <Button className="w-full" size="lg">
+                        Proceed to Checkout
+                      </Button>
+                    </a>
                   </Link>
 
                   <Link href="/products">
-                    <Button variant="outline" className="w-full">
-                      Continue Shopping
-                    </Button>
+                    <a>
+                      <Button variant="outline" className="w-full">
+                        Continue Shopping
+                      </Button>
+                    </a>
                   </Link>
 
                   <Button

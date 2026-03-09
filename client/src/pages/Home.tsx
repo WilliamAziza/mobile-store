@@ -64,7 +64,9 @@ export default function Home() {
           <h1 className="text-5xl font-bold mb-4">Welcome to MobileStore</h1>
           <p className="text-xl text-foreground/70 mb-8">Discover the latest mobile devices and accessories at the best prices</p>
           <Link href="/products">
-            <Button size="lg">Shop Now</Button>
+            <a>
+              <Button size="lg">Shop Now</Button>
+            </a>
           </Link>
         </div>
       </section>
@@ -125,7 +127,9 @@ export default function Home() {
                   <CardContent>
                     <p className="text-foreground/70 mb-4 line-clamp-2">{product.description}</p>
                     <Link href={`/products/${product.id}`}>
-                      <Button className="w-full">View Details</Button>
+                      <a>
+                        <Button className="w-full">View Details</Button>
+                      </a>
                     </Link>
                   </CardContent>
                 </Card>
@@ -134,7 +138,9 @@ export default function Home() {
           )}
           <div className="text-center mt-12">
             <Link href="/products">
-              <Button variant="outline" size="lg">View All Products</Button>
+              <a>
+                <Button variant="outline" size="lg">View All Products</Button>
+              </a>
             </Link>
           </div>
         </div>

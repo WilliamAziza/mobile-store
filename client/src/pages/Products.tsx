@@ -148,10 +148,12 @@ export default function Products() {
                     <CardContent>
                       <p className="text-foreground/70 mb-4 line-clamp-3">{product.description}</p>
                       <div className="flex gap-2">
-                        <Link href={`/products/${product.id}`} className="flex-1">
-                          <Button variant="outline" className="w-full">
-                            View Details
-                          </Button>
+                        <Link href={`/products/${product.id}`}>
+                          <a className="flex-1">
+                            <Button variant="outline" className="w-full">
+                              View Details
+                            </Button>
+                          </a>
                         </Link>
                         <Button
                           onClick={() => handleAddToCart(product.id)}

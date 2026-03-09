@@ -42,7 +42,9 @@ export default function ProductDetail() {
       <div className="min-h-screen flex flex-col items-center justify-center">
         <p className="text-lg mb-4">Product not found</p>
         <Link href="/products">
-          <Button>Back to Products</Button>
+          <a>
+            <Button>Back to Products</Button>
+          </a>
         </Link>
       </div>
     );
